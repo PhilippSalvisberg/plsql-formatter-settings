@@ -1,3 +1,13 @@
+# Discontinuation Notice
+
+**This project has been discontinued and is no longer maintained.** For lightweight SQL and PL/SQL formatting in VS Code, install [dbLinter for VS Code](https://marketplace.visualstudio.com/items?itemName=Grisselbav.dblinter).
+
+I created this fork to continue maintaining the [Trivadis formatter settings](https://github.com/Trivadis/plsql-formatter-settings). The formatter relies on a JavaScript engine. JDK 15 removed Nashorn, and Oracle SQLcl 26.2 ships without a JavaScript engine, including when bundled with SQL Developer for VS Code. Running the formatter in SQLcl on a newer standard JDK therefore requires installing a JavaScript engine separately. I decided against maintaining a formatter that depended on that workaround. See [The Return of SQLcl’s SCRIPT Command](https://www.salvis.com/blog/2026/07/25/the-return-of-sqlcls-script-command/).
+
+I rewrote the lightweight formatter from scratch and made it part of dbLinter for VS Code. See [The Lightweight Formatter Moves to VS Code](https://www.salvis.com/blog/2026/12/18/the-lightweight-formatter-moves-to-vs-code/) for details.
+
+The settings and instructions below remain available for the versions listed here.
+
 # PL/SQL & SQL Formatter Settings
 
 ## Introduction
